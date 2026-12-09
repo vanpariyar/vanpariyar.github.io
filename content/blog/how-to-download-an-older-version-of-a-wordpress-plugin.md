@@ -37,7 +37,7 @@ The Advanced View page displays technical stats, active version growth, and deve
 
 Directly under **Previous Versions**, you will see a dropdown menu (set to **Development Version** by default) next to a blue **Download** button.
 
-<figure><img src="/images/blog/output%20(1)%20(4).jpg" alt="&quot;Download&quot; button under Advanced Options" title="&quot;Download&quot; button under Advanced Options"><figcaption>"Download" button under Advanced Options</figcaption></figure>
+<figure><img src="/images/blog/download-older-version-selector.jpg" alt="&quot;Download&quot; button under Advanced Options" title="&quot;Download&quot; button under Advanced Options"><figcaption>"Download" button under Advanced Options</figcaption></figure>
 
 ### 4. Select Your Version and Download the ZIP File
 
