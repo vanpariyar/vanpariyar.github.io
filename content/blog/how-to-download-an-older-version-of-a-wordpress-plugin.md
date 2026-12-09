@@ -29,7 +29,7 @@ Go to the [WordPress.org Plugin Directory](https://wordpress.org/plugins/) and s
 
 On the plugin's main page, look at the metadata sidebar on the right-hand side—right below the **Tags** section and above **Ratings**. Click the **Advanced View** link.
 
-<figure><img src="/images/advanced-view-link.jpg" alt="Advance View Link" title="Advance View Link"><figcaption>"Advanced View" link highlighted in the right sidebar</figcaption></figure>
+<figure><img src="/images/blog/advanced-view-link.jpg" alt="Advance View Link" title="Advance View Link"><figcaption>"Advanced View" link highlighted in the right sidebar</figcaption></figure>
 
 ### 3. Scroll Down to the "Previous Versions" Section
 
@@ -37,7 +37,7 @@ The Advanced View page displays technical stats, active version growth, and deve
 
 Directly under **Previous Versions**, you will see a dropdown menu (set to **Development Version** by default) next to a blue **Download** button.
 
-<figure><img src="/images/output%20%281%29%20%284%29.jpg" alt="&quot;Download&quot; button under Advanced Options" title="&quot;Download&quot; button under Advanced Options"><figcaption>"Download" button under Advanced Options</figcaption></figure>
+<figure><img src="/images/blog/output%20(1)%20(4).jpg" alt="&quot;Download&quot; button under Advanced Options" title="&quot;Download&quot; button under Advanced Options"><figcaption>"Download" button under Advanced Options</figcaption></figure>
 
 ### 4. Select Your Version and Download the ZIP File
 
