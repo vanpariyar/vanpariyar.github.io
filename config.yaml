@@ -4,42 +4,7 @@ locale: en-us
 pagination:
     pagerSize: 5
 
-module:
-    imports:
-        - path: hugo-theme-stack
-          mounts:
-            - source: layouts
-              target: layouts
-            - source: layouts
-              target: layouts/_default
-            - source: layouts/_partials
-              target: layouts/partials
-            - source: layouts/_shortcodes
-              target: layouts/shortcodes
-            - source: assets
-              target: assets
-            - source: static
-              target: static
-            - source: archetypes
-              target: archetypes
-            - source: data
-              target: data
-            - source: i18n
-              target: i18n
-    # Explicitly mount project root folders so they aren't ignored
-    mounts:
-        - source: content
-          target: content
-        - source: static
-          target: static
-        - source: layouts
-          target: layouts
-        - source: assets
-          target: assets
-        - source: data
-          target: data
-        - source: i18n
-          target: i18n
+theme: hugo-theme-stack
 
 title: Ronak Vanpariya
 
@@ -58,11 +23,13 @@ languages:
     #     title: موقع تجريبي
     #     weight: 3
 
-# Change it to your Disqus shortname before using
-disqusShortname: hugo-theme-stack
-
-# GA Tracking ID
-googleAnalytics: G-T7YMQ8HWGV
+services:
+    # Change it to your Disqus shortname before using
+    disqus:
+        shortname: hugo-theme-stack
+    # GA Tracking ID
+    googleAnalytics:
+        id: G-T7YMQ8HWGV
 
 # Theme i18n support
 # Available values: en, fr, id, ja, ko, pt-br, zh-cn, zh-tw, es, de, nl, it, th, el, uk, ar
@@ -90,7 +57,6 @@ taxonomies:
 params:
     mainSections:
         - blog
-    featuredImageField: image
     rssFullContent: true
     favicon: https://vanpariyar.in/images/favicon.png
 
@@ -105,10 +71,7 @@ params:
     sidebar:
         emoji: 🙂
         subtitle: Just a simple person and Programmer :).
-        avatar:
-            enabled: true
-            local: false
-            src: https://avatars1.githubusercontent.com/u/26689210?s=460&u=7532c1409e49827c72a8b59b2e0f8f139f5ba9f3&v=4
+        avatar: https://avatars1.githubusercontent.com/u/26689210?s=460&u=7532c1409e49827c72a8b59b2e0f8f139f5ba9f3&v=4
 
     article:
         math: false
@@ -237,7 +200,7 @@ params:
         default: auto
 
     imageProcessing:
-        cover:
+        thumbnail:
             enabled: true
         content:
             enabled: true
@@ -254,36 +217,42 @@ menu:
           url: https://github.com/vanpariyar
           params:
               icon: brand-github
+              newTab: true
 
         - identifier: twitter
           name: Twitter
           url: https://twitter.com/vanpariyaronakj
           params:
               icon: brand-twitter
+              newTab: true
 
         - identifier: facebook
           name: facebook
           url: https://facebook.com/ronak.vanpariya.12
           params:
               icon: brand-facebook
+              newTab: true
 
         - identifier: instagram
           name: instagram
           url: https://instagram.com/ronak_vanpariya
           params:
               icon: brand-instagram
+              newTab: true
         
         - identifier: linkedin
           name: linkedin
           url: https://www.linkedin.com/in/ronak-vanpariya
           params:
               icon: brand-linkedin
+              newTab: true
 
         - identifier: mail
           name: mail
           url: 'mailto:ronak@vanpariyar.in'
           params:
               icon: brand-mail
+              newTab: true
 
 related:
     includeNewer: true
